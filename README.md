@@ -36,7 +36,7 @@ All random processes use a fixed seed (2026). The reported results were produced
 
 ## Authors
 
-[Names], Department of Urban and Regional Planning, KUET.
+Group 11, Transportation Planning Studio, Department of Urban and Regional Planning, KUET.
 
 ## License
 
